@@ -50,7 +50,11 @@ The IE Bank Account Management System allows users to manage their bank accounts
 The model, view and controller are all connected to each other, and they work together to make the web application work. When an action is done through teh view, the controller updates the model to reflect the new changes, and updates the view to reflect these new changes.
 
 ### Infrastructure Architecture Design
-![](https://github.com/jafarobeidat/ie-bank-fe-2024/blob/main/Infrastructue%20Architecture%20Design%20Diagram.png)
+
+
+
+
+
 ### Environments Design
 The application will be deployed to two environments: development, and UAT (user acceptance testing). The application is deployed to the development environment everytime code is pushed on any branch, where we build the project first, and then run tests to ensure that the code is working as expected. The project is deployed to the UAT environment when a pull request is made to merge into main, where we also build the project and run tests to ensure that the code is working as expected. The UAT environment is used for end-user testing to ensure that the application meets the requirements before it's deployed to production.
 
@@ -200,11 +204,12 @@ To ensure the bank web app operates smoothly, the following system maintenance a
 
 
 ## Software Modelling 
-### Use Case and Sequential Model
-![CleanShot 2024-10-14 at 15 54 04@2x](https://github.com/user-attachments/assets/30dd13a7-0b31-49e5-8a40-301dd7345e8d)
-### Entity Relationship Diagram
-
 ### Data Flow Diagram
+![CleanShot 2024-10-14 at 14 55 30@2x](https://github.com/user-attachments/assets/6c591cbb-f99e-4303-bcc7-c9add65793d1)
+### Entity Relationship Diagram
+![CleanShot 2024-10-14 at 14 55 30@2x](https://github.com/user-attachments/assets/75e24b7c-2049-46c2-a5d6-f3ea1bbc4236)
+### Use Case and Sequential Model
+![CleanShot 2024-10-14 at 15 13 04@2x](https://github.com/user-attachments/assets/74844d7a-779a-49a8-a7e8-368648b369d3)
 
 ## Software Quality Assurance (SQA) Requirements 
 ### Test plan
