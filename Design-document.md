@@ -207,7 +207,8 @@ To ensure the bank web app operates smoothly, the following system maintenance a
 ![CleanShot 2024-10-14 at 15 54 04@2x](https://github.com/user-attachments/assets/c2beb241-a8ef-480c-b43b-1d12ed1b663e)
 
 ### Entity Relationship Diagram
-![CleanShot 2024-10-14 at 14 55 30@2x](https://github.com/user-attachments/assets/75e24b7c-2049-46c2-a5d6-f3ea1bbc4236)
+<img width="303" alt="Screen Shot 2024-10-14 at 11 15 40 PM" src="https://github.com/user-attachments/assets/0e4a55e4-ef68-477d-8ef9-50b566f0e6b6">
+
 
 ### Use Case and Sequential Model
 
