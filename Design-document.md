@@ -203,11 +203,15 @@ To ensure the bank web app operates smoothly, the following system maintenance a
 
 ## Software Modelling 
 ### Data Flow Diagram
+
 ![CleanShot 2024-10-14 at 15 54 04@2x](https://github.com/user-attachments/assets/c2beb241-a8ef-480c-b43b-1d12ed1b663e)
+
 ### Entity Relationship Diagram
 ![CleanShot 2024-10-14 at 14 55 30@2x](https://github.com/user-attachments/assets/75e24b7c-2049-46c2-a5d6-f3ea1bbc4236)
+
 ### Use Case and Sequential Model
-![CleanShot 2024-10-14 at 15 13 04@2x](https://github.com/user-attachments/assets/74844d7a-779a-49a8-a7e8-368648b369d3)
+
+![CleanShot 2024-10-14 at 19 46 20@2x](https://github.com/user-attachments/assets/6c32bf4e-4709-46ad-9dfc-f468b962e6c6)
 
 ## Software Quality Assurance (SQA) Requirements 
 ### Test plan
