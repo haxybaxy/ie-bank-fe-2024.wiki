@@ -50,8 +50,8 @@ The IE Bank Account Management System allows users to manage their bank accounts
 The model, view and controller are all connected to each other, and they work together to make the web application work. When an action is done through teh view, the controller updates the model to reflect the new changes, and updates the view to reflect these new changes.
 
 ### Infrastructure Architecture Design
-![New Project](https://github.com/user-attachments/assets/18b69242-3f46-4394-8d1c-01659f8323df)
 
+![New Project(1)](https://github.com/user-attachments/assets/23c401e2-e933-4b4b-83e1-0be54e83b5d2)
 
 ### Environments Design
 The application will be deployed to two environments: development, and UAT (user acceptance testing). The application is deployed to the development environment everytime code is pushed on any branch, where we build the project first, and then run tests to ensure that the code is working as expected. The project is deployed to the UAT environment when a pull request is made to merge into main, where we also build the project and run tests to ensure that the code is working as expected. The UAT environment is used for end-user testing to ensure that the application meets the requirements before it's deployed to production.
