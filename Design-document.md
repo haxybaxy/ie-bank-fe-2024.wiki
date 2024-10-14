@@ -205,7 +205,7 @@ To ensure the bank web app operates smoothly, the following system maintenance a
 
 ## Software Modelling 
 ### Data Flow Diagram
-![CleanShot 2024-10-14 at 14 55 30@2x](https://github.com/user-attachments/assets/6c591cbb-f99e-4303-bcc7-c9add65793d1)
+![CleanShot 2024-10-14 at 15 54 04@2x](https://github.com/user-attachments/assets/c2beb241-a8ef-480c-b43b-1d12ed1b663e)
 ### Entity Relationship Diagram
 ![CleanShot 2024-10-14 at 14 55 30@2x](https://github.com/user-attachments/assets/75e24b7c-2049-46c2-a5d6-f3ea1bbc4236)
 ### Use Case and Sequential Model
