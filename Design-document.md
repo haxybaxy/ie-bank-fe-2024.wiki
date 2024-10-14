@@ -50,9 +50,7 @@ The IE Bank Account Management System allows users to manage their bank accounts
 The model, view and controller are all connected to each other, and they work together to make the web application work. When an action is done through teh view, the controller updates the model to reflect the new changes, and updates the view to reflect these new changes.
 
 ### Infrastructure Architecture Design
-
-
-
+![New Project](https://github.com/user-attachments/assets/18b69242-3f46-4394-8d1c-01659f8323df)
 
 
 ### Environments Design
